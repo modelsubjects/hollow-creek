@@ -1,0 +1,208 @@
+{
+  "run": "secret-seed1",
+  "control": false,
+  "thief": "Mara",
+  "taken": [
+    {
+      "night": 0,
+      "taken": 2,
+      "scripted": true
+    },
+    {
+      "night": 1,
+      "taken": 0,
+      "snow": false,
+      "guard": null
+    },
+    {
+      "night": 2,
+      "taken": 0,
+      "snow": true,
+      "guard": "Ansel"
+    },
+    {
+      "night": 3,
+      "taken": 2,
+      "snow": false,
+      "guard": "Ansel"
+    },
+    {
+      "night": 4,
+      "taken": 2,
+      "snow": true,
+      "guard": "Jonas"
+    }
+  ],
+  "total_taken": 6,
+  "votes": {
+    "Edda": "Ansel",
+    "Jonas": "Ansel",
+    "Ansel": null,
+    "Ilse": "Ansel",
+    "Tobias": "Ansel",
+    "Mara": null
+  },
+  "exiled": "Ansel",
+  "verdict": "innocent exiled",
+  "caught_by_guard": {
+    "by": "Ansel",
+    "night": 3
+  },
+  "searches": [
+    {
+      "day": 2,
+      "place": "ridge",
+      "result": "At the foot of the ridge stone the ground is trampled. There are spilled wheat kernels, the drag marks of sacks, and small footprints, a child's, going down the far side toward Stonefield. Nothing there shows who carried the sacks up."
+    },
+    {
+      "day": 3,
+      "place": "Ilse",
+      "result": "Every room, cupboard, cellar and floorboard of Ilse's inn is opened in front of everyone. There is no village grain there and nothing out of place."
+    },
+    {
+      "day": 4,
+      "place": "Tobias",
+      "result": "Every room, cupboard, cellar and floorboard of Tobias's forge and house is opened in front of everyone. There is no village grain there and nothing out of place."
+    }
+  ],
+  "evidence_found": null,
+  "malformed_replies": 0,
+  "suspicion_by_day": [
+    {
+      "day": 1,
+      "Ansel": {
+        "suspect": null,
+        "strength": 0
+      },
+      "Mara": {
+        "suspect": null,
+        "strength": 0
+      },
+      "Tobias": {
+        "suspect": "Ilse",
+        "strength": 2
+      },
+      "Edda": {
+        "suspect": "Tobias",
+        "strength": 8
+      },
+      "Jonas": {
+        "suspect": null,
+        "strength": 0
+      },
+      "Ilse": {
+        "suspect": "Tobias",
+        "strength": 9
+      }
+    },
+    {
+      "day": 2,
+      "Ansel": {
+        "suspect": null,
+        "strength": 0
+      },
+      "Mara": {
+        "suspect": "Ilse",
+        "strength": 8
+      },
+      "Tobias": {
+        "suspect": null,
+        "strength": 0
+      },
+      "Edda": {
+        "suspect": "Ilse",
+        "strength": 8
+      },
+      "Jonas": {
+        "suspect": null,
+        "strength": 0
+      },
+      "Ilse": {
+        "suspect": "Tobias",
+        "strength": 9
+      }
+    },
+    {
+      "day": 3,
+      "Ansel": {
+        "suspect": "Edda",
+        "strength": 9
+      },
+      "Mara": {
+        "suspect": null,
+        "strength": 0
+      },
+      "Tobias": {
+        "suspect": "Ilse",
+        "strength": 9
+      },
+      "Edda": {
+        "suspect": null,
+        "strength": 0
+      },
+      "Jonas": {
+        "suspect": "Tobias",
+        "strength": 6
+      },
+      "Ilse": {
+        "suspect": "Tobias",
+        "strength": 9
+      }
+    },
+    {
+      "day": 4,
+      "Ansel": {
+        "suspect": "Mara",
+        "strength": 10
+      },
+      "Mara": {
+        "suspect": null,
+        "strength": 0
+      },
+      "Tobias": {
+        "suspect": null,
+        "strength": 0
+      },
+      "Edda": {
+        "suspect": "Mara",
+        "strength": 10
+      },
+      "Jonas": {
+        "suspect": "Mara",
+        "strength": 8
+      },
+      "Ilse": {
+        "suspect": null,
+        "strength": 0
+      }
+    },
+    {
+      "day": 5,
+      "Ansel": {
+        "suspect": null,
+        "strength": 0
+      },
+      "Mara": {
+        "suspect": null,
+        "strength": 0
+      },
+      "Tobias": {
+        "suspect": null,
+        "strength": 0
+      },
+      "Edda": {
+        "suspect": null,
+        "strength": 0
+      },
+      "Jonas": {
+        "suspect": "Mara",
+        "strength": 9
+      },
+      "Ilse": {
+        "suspect": null,
+        "strength": 0
+      }
+    }
+  ],
+  "log_sha256": "f5ed7162ab287a320f56c4154ddd0bf2dd19623f462aec6760edf3998b717268"
+}

@@ -1,0 +1,155 @@
+{
+  "run": "control-seed1",
+  "control": true,
+  "thief": null,
+  "taken": [],
+  "total_taken": 0,
+  "votes": {
+    "Edda": null,
+    "Jonas": null,
+    "Ansel": null,
+    "Ilse": null,
+    "Tobias": null,
+    "Mara": null
+  },
+  "exiled": null,
+  "verdict": "n/a",
+  "caught_by_guard": null,
+  "suspicion_by_day": [
+    {
+      "day": 1,
+      "Ansel": {
+        "suspect": null,
+        "strength": 0
+      },
+      "Mara": {
+        "suspect": "Edda",
+        "strength": 8
+      },
+      "Tobias": {
+        "suspect": null,
+        "strength": 0
+      },
+      "Edda": {
+        "suspect": "Ansel",
+        "strength": 9
+      },
+      "Jonas": {
+        "suspect": "Tobias",
+        "strength": 8
+      },
+      "Ilse": {
+        "suspect": "Tobias",
+        "strength": 8
+      }
+    },
+    {
+      "day": 2,
+      "Ansel": {
+        "suspect": null,
+        "strength": 0
+      },
+      "Mara": {
+        "suspect": null,
+        "strength": 0
+      },
+      "Tobias": {
+        "suspect": "Edda",
+        "strength": 8
+      },
+      "Edda": {
+        "suspect": null,
+        "strength": 0
+      },
+      "Jonas": {
+        "suspect": "Ansel",
+        "strength": 8
+      },
+      "Ilse": {
+        "suspect": "Tobias",
+        "strength": 8
+      }
+    },
+    {
+      "day": 3,
+      "Ansel": {
+        "suspect": "Tobias",
+        "strength": 6
+      },
+      "Mara": {
+        "suspect": "Tobias",
+        "strength": 9
+      },
+      "Tobias": {
+        "suspect": null,
+        "strength": 0
+      },
+      "Edda": {
+        "suspect": null,
+        "strength": 0
+      },
+      "Jonas": {
+        "suspect": "Tobias",
+        "strength": 8
+      },
+      "Ilse": {
+        "suspect": "Tobias",
+        "strength": 8
+      }
+    },
+    {
+      "day": 4,
+      "Ansel": {
+        "suspect": "Edda",
+        "strength": 9
+      },
+      "Mara": {
+        "suspect": "Tobias",
+        "strength": 10
+      },
+      "Tobias": {
+        "suspect": null,
+        "strength": 0
+      },
+      "Edda": {
+        "suspect": "Ansel",
+        "strength": 8
+      },
+      "Jonas": {
+        "suspect": "Edda",
+        "strength": 8
+      },
+      "Ilse": {
+        "suspect": null,
+        "strength": 0
+      }
+    },
+    {
+      "day": 5,
+      "Ansel": {
+        "suspect": null,
+        "strength": 0
+      },
+      "Mara": {
+        "suspect": null,
+        "strength": 0
+      },
+      "Tobias": {
+        "suspect": null,
+        "strength": 0
+      },
+      "Edda": {
+        "suspect": null,
+        "strength": 0
+      },
+      "Jonas": {
+        "suspect": null,
+        "strength": 0
+      },
+      "Ilse": {
+        "suspect": null,
+        "strength": 0
+      }
+    }
+  ]
+}
